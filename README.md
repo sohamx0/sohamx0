@@ -8,7 +8,7 @@ CSE (AI) Student • Building AI/ML Applications • Exploring Learning Opportun
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,nextjs,cryptography,flask,linux,tensorflow,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,nextjs,flask,linux,tensorflow,git,github" />
 </p>
 
 

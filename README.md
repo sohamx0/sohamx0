@@ -26,9 +26,6 @@ CSE (AI) Student • Building AI/ML Applications • Exploring Learning Opportun
   <a href="mailto:sohammaid23@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
-  <a href="https://instagram.com/soham23_esz">
-    <img src="https://skillicons.dev/icons?i=instagram" />
-  </a>
 </p>
 
 
